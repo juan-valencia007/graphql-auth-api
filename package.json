@@ -1,0 +1,27 @@
+{
+  "name": "proyecto-estructura",
+  "version": "1.0.0",
+  "description": "Backend GraphQL con MongoDB para gestión de usuarios y perfiles",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed:admin": "node src/scripts/seedAdmin.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@apollo/server": "^4.12.2",
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.4.7",
+    "graphql": "^16.11.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.12.2"
+  }
+}
